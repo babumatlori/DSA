@@ -30,7 +30,7 @@ class highsmallFre {
                 secondElement = key;
             }
 
-            
+
             if(freq < minfreq) {
                 minfreq = freq;
                 minElement = key;
@@ -41,6 +41,9 @@ class highsmallFre {
             //     secondElement = key;
             // }
 
+
+
+
         }
             System.out.println("Highest Element: " + maxElement);
             System.out.println("Smallest Element: " + minElement);
@@ -49,5 +52,7 @@ class highsmallFre {
             System.out.println("Highest Element Frequency: " + maxFreq);
             System.out.println("Smallest Element Frequency: "+ minfreq);
             System.out.println("Second smallest Freq: " + secondElementFreq);
+            int sum = maxElement + secondElement;
+            System.out.println("Sum of highest and secondHighest element: " + sum);
     }
 }
